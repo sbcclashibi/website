@@ -7,8 +7,24 @@
       "title": "Commentary: Feast of Christ the King"
     },
     {
-      "details": "There will be ONE mass on Sunday, 22nd November, 2026. Offertory will be led by Legion of Mary and the Tuesday borns. Prayer of the faithful will be led by the Lectors.",
-      "title": "Mass Schedule: Feast of Christ the King"
+      "details": "There will be ONE mass on Sunday, 29th November, 2026. Offertory will be led by the Wednesday borns and the Catholic Men Association. Prayer of the faithful will be led by the Lectors.",
+      "title": "Mass Schedule: First Sunday of Advent"
+    },
+    {
+      "details": "Advent Vespers begins on Saturday 28th November at 6pm",
+      "title": "Advent Vespers"
+    },
+    {
+      "details": "This year's End of year Revival is scheduled from Wednesday 25th to Friday 27th November, 2026 under the theme “Unquenchable light: shining bright even through the darkest season” at 7pm each night",
+      "title": "End of Year Revival"
+    },
+    {
+      "details": "The Corpus Christi Philharmonic Choir presents ADVENT IN SONGS III under the theme: “REJOICE! THE KING OF GLORY COMES” on Sunday, 29th November 2026 at 6:00 PM at Corpus Christi Catholic Church, Sakumono.",
+      "title": "Advent in Songs III"
+    },
+    {
+      "details": "The Campbell Foundation Christmas Fundraising Concert comes of on 6th December in the Christ the King Parish Hall at 5pm to support the Ho Leprosarium",
+      "title": "Campbell Foundation Christmas Concert Fundraising"
     },
     {
       "details": "The  climax of this year's harvest is scheduled for December 27. Parishioners are encouraged to redeem their pledges at the finance desk at mass.",
@@ -20,14 +36,27 @@
     }
   ],
   "schedules": {
-    "liturgicalWeek": "33rd Week in Ordinary Time, 15th - 21st Nov, 2026",
+    "liturgicalWeek": "34th Week in Ordinary Time, 22nd - 28th Nov, 2026",
     "events": [
+
+      {
+        "details": "Date: 25th-27th November, 2026 | Time: 7:00pm | Venue: Church premises",
+        "rate": "Free",
+        "subtitle": "The theme for this year's revival is: “Unquenchable light: shining bright even through the darkest season”",
+        "title": "End of Year Revival"
+      },
+      {
+        "details": "Date: 29th November, 2026 | Time: 6:00pm | Venue: Corpus Christi Catholic Church, Sakumono",
+        "rate": "Free",
+        "subtitle": "The Corpus Christi Philharmonic Choir presents 'Advent in Songs III, a choral concert to usher in the season.",
+        "title": "Advent in Songs III"
+      }
     ],
     "masses": [
       {
         "details": "",
-        "subtitle": "First Mass at 7:00am, Second Mass at 9:30am",
-        "title": "33rd Sunday in Ordinary Time"
+        "subtitle": "One Mass at 7:30am",
+        "title": "First Sunday of Advent"
       },
       {
         "details": "",
