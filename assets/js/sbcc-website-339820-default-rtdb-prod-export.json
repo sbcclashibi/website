@@ -1,26 +1,26 @@
 {
   "announcements": [
     {
-      "details": "Read the commentary on the readings for the Feast of Christ the King.",
-      "link": "/commentary/2026/11/21/commentary-feast-of-christ-the-king-year-a/",
+      "details": "Read the commentary on the readings for the Second Sunday of Advent.",
+      "link": "/commentary/2026/12/05/commentary-2nd-sunday-of-advent-year-b-1/",
       "linkText": "Read Now",
-      "title": "Commentary: Feast of Christ the King"
+      "title": "Commentary: Second Sunday of Advent"
     },
     {
-      "details": "There will be ONE mass on Sunday, 29th November, 2026. Offertory will be led by the Wednesday borns and the Catholic Men Association. Prayer of the faithful will be led by the Lectors.",
-      "title": "Mass Schedule: First Sunday of Advent"
+      "details": "There will be TWO masses on Sunday, 6th December, 2026. Offertory will be led by the Sacred Heart of Jesus Confraternity and Thursday borns respectively. Prayer of the faithful will be led by the Lectors.",
+      "title": "Mass Schedule: Second Sunday of Advent"
     },
     {
-      "details": "Advent Vespers begins on Saturday 28th November at 6pm",
+      "details": "Advent Vespers continues on Saturday 5th December at 6pm",
       "title": "Advent Vespers"
     },
     {
-      "details": "This year's End of year Revival is scheduled from Wednesday 25th to Friday 27th November, 2026 under the theme “Unquenchable light: shining bright even through the darkest season” at 7pm each night",
-      "title": "End of Year Revival"
+      "details": "Kindly note that, this year's Christmas Sales will take place on Sunday, 13th December 2026, after both Masses. Please see me or Mrs Rebecca Amanor-Ofori to register or use the Google form links on our various platforms",
+      "title": "Christmas Sales"
     },
     {
-      "details": "The Corpus Christi Philharmonic Choir presents ADVENT IN SONGS III under the theme: “REJOICE! THE KING OF GLORY COMES” on Sunday, 29th November 2026 at 6:00 PM at Corpus Christi Catholic Church, Sakumono.",
-      "title": "Advent in Songs III"
+      "details": "Please, note that there will be a blood donation exercise on Sunday, 13th December, 2026. We are entreated to come prepared to donate to save a life.",
+      "title": "Blood Donation Exercise"
     },
     {
       "details": "The Campbell Foundation Christmas Fundraising Concert comes of on 6th December in the Christ the King Parish Hall at 5pm to support the Ho Leprosarium",
@@ -36,20 +36,19 @@
     }
   ],
   "schedules": {
-    "liturgicalWeek": "34th Week in Ordinary Time, 22nd - 28th Nov, 2026",
+    "liturgicalWeek": "1st Week of Advent, 29th Nov - 5th Dec, 2026",
     "events": [
-
       {
-        "details": "Date: 25th-27th November, 2026 | Time: 7:00pm | Venue: Church premises",
-        "rate": "Free",
-        "subtitle": "The theme for this year's revival is: “Unquenchable light: shining bright even through the darkest season”",
-        "title": "End of Year Revival"
+        "details": "Date: 20th December, 2026 | Time: TBA | Venue: Church Premises",
+        "rate": "50 cedis",
+        "subtitle": "Further details for the event will be communicated in due course",
+        "title": "Carol Service"
       },
       {
-        "details": "Date: 29th November, 2026 | Time: 6:00pm | Venue: Corpus Christi Catholic Church, Sakumono",
-        "rate": "Free",
-        "subtitle": "The Corpus Christi Philharmonic Choir presents 'Advent in Songs III, a choral concert to usher in the season.",
-        "title": "Advent in Songs III"
+        "details": "Date: 12th December, 2026 | Departure: 5:30pm | Venue: Archbishop Andoh Catechetical Centre, Kordiabe",
+        "rate": "50 cedis",
+        "subtitle": "",
+        "title": "Advent Recollection"
       }
     ],
     "masses": [
