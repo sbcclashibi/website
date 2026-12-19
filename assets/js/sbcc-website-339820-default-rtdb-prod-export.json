@@ -1,14 +1,14 @@
 {
   "announcements": [
     {
-      "details": "Read the commentary on the readings for the Third Sunday of Advent.",
-      "link": "/commentary/2026/12/12/commentary-3rd-sunday-of-advent-year-b/",
+      "details": "Read the commentary on the readings for the Fourth Sunday of Advent.",
+      "link": "/commentary/2026/12/19/commentary-4th-sunday-of-advent-year-b-1/",
       "linkText": "Read Now",
-      "title": "Commentary: Third Sunday of Advent"
+      "title": "Commentary: Fourth Sunday of Advent"
     },
     {
-      "details": "There will be TWO masses on Sunday, 13th December, 2026. Offertory will be led by the Friday borns and St. Theresa of the Child Jesus respectively. Prayer of the faithful will be led by the Lectors.",
-      "title": "Mass Schedule: Third Sunday of Advent"
+      "details": "There will be TWO masses on Sunday, 20th December, 2026. Offertory will be led by the Knights and Ladies of Marshall and the Thursday borns respectively. Prayer of the faithful will be led by the Lectors.",
+      "title": "Mass Schedule: Fourth Sunday of Advent"
     },
     {
       "details": "Advent Vespers continues on Saturday 19th December at 6pm",
@@ -17,10 +17,6 @@
     {
       "details": "Kindly note that, this year's Christmas Sales will take place on Sunday, 20th December 2026, after both Masses. Please see me or Mrs Rebecca Amanor-Ofori to register or use the Google form links on our various platforms",
       "title": "Christmas Sales on 20th December"
-    },
-    {
-      "details": "Please, note that there will be a blood donation exercise on Sunday, 13th December, 2026. We are entreated to come prepared to donate to save a life.",
-      "title": "Blood Donation Exercise"
     },
     {
       "details": "The  climax of this year's harvest is scheduled for December 27. Parishioners are encouraged to redeem their pledges at the finance desk at mass.",
@@ -32,26 +28,20 @@
     }
   ],
   "schedules": {
-    "liturgicalWeek": "2nd Week of Advent, 6th - 12th Dec, 2026",
+    "liturgicalWeek": "3rd Week of Advent, 13th - 19th Dec, 2026",
     "events": [
       {
         "details": "Date: 20th December, 2026 | Time: TBA | Venue: Church Premises",
         "rate": "50 cedis",
         "subtitle": "Further details for the event will be communicated in due course",
         "title": "Carol Service"
-      },
-      {
-        "details": "Date: 12th December, 2026 | Departure: 5:30pm | Venue: Archbishop Andoh Catechetical Centre, Kordiabe",
-        "rate": "50 cedis",
-        "subtitle": "",
-        "title": "Advent Recollection"
       }
     ],
     "masses": [
       {
         "details": "",
         "subtitle": "First Mass at 7:00am, Second Mass at 9:30am",
-        "title": "Second Sunday of Advent"
+        "title": "Fourth Sunday of Advent"
       },
       {
         "details": "",
