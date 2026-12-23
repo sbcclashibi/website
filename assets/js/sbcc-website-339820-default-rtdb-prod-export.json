@@ -2,25 +2,21 @@
   "announcements": [
     {
       "details": "Read the commentary on the readings for the Fourth Sunday of Advent.",
-      "link": "/commentary/2026/12/19/commentary-4th-sunday-of-advent-year-b-1/",
+      "link": "/commentary/2026/12/19/commentary-4th-sunday-of-easter-year-b-1/",
       "linkText": "Read Now",
       "title": "Commentary: Fourth Sunday of Advent"
     },
     {
-      "details": "There will be TWO masses on Sunday, 20th December, 2026. Offertory will be led by the Knights and Ladies of Marshall and the Thursday borns respectively. Prayer of the faithful will be led by the Lectors.",
-      "title": "Mass Schedule: Fourth Sunday of Advent"
-    },
-    {
-      "details": "Advent Vespers continues on Saturday 19th December at 6pm",
-      "title": "Advent Vespers"
-    },
-    {
-      "details": "Kindly note that, this year's Christmas Sales will take place on Sunday, 20th December 2026, after both Masses. Please see me or Mrs Rebecca Amanor-Ofori to register or use the Google form links on our various platforms",
-      "title": "Christmas Sales on 20th December"
+      "details": "There will be ONE mass on Sunday, 27th December, 2026. Offertory will be led by St. Vincent de Paul and the Monday borns. Prayer of the faithful will be led by the Lectors.",
+      "title": "Mass Schedule: The Holy Family of Jesus, Mary and Joseph"
     },
     {
       "details": "The  climax of this year's harvest is scheduled for December 27. Parishioners are encouraged to redeem their pledges at the finance desk at mass.",
       "title": "Harvest 2026 Climax"
+    },
+    {
+      "details": "There will be In His Presence on Sunday 27th December at 6pm.",
+      "title": "In His Presence"
     },
     {
       "details": "The St. Bakhita Band is calling interested young people to join. It is open to children 10 years and above. We are all entreated to encourage our young ones to join. Register with Mr Agobo or Mrs Neequaye.",
@@ -28,11 +24,11 @@
     }
   ],
   "schedules": {
-    "liturgicalWeek": "3rd Week of Advent, 13th - 19th Dec, 2026",
+    "liturgicalWeek": "4th Week of Advent, 20th - 26th Dec, 2026",
     "events": [
       {
-        "details": "Date: 20th December, 2026 | Time: TBA | Venue: Church Premises",
-        "rate": "50 cedis",
+        "details": "Date: 20th December, 2026 | Time: 6pm | Venue: Church Premises",
+        "rate": "",
         "subtitle": "Further details for the event will be communicated in due course",
         "title": "Carol Service"
       }
@@ -45,13 +41,23 @@
       },
       {
         "details": "",
-        "subtitle": "Monday, Wednesday to Friday at 6am",
+        "subtitle": "Monday and Wednesday at 6am",
         "title": "Weekday Morning Mass"
       },
       {
         "details": "",
         "subtitle": "Tuesday at 7pm",
         "title": "Weekday Evening Mass"
+      },
+      {
+        "details": "",
+        "subtitle": "Thursday at 7pm",
+        "title": "Christmas Vigil Mass"
+      },
+      {
+        "details": "Offertory will be led by the Sunday borns and the Knights and Ladies of St John International",
+        "subtitle": "Friday at 8am",
+        "title": "The Nativity of the Lord"
       },
       {
         "details": "Mass begins after 6:00am rosary prayers.",
