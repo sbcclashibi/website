@@ -1,10 +1,10 @@
 {
   "announcements": [
     {
-      "details": "Read the commentary on the readings for the Fourth Sunday of Advent.",
+      "details": "Read the commentary on the readings for the Feast of the Holy Family.",
       "link": "/commentary/2026/12/19/commentary-4th-sunday-of-easter-year-b-1/",
       "linkText": "Read Now",
-      "title": "Commentary: Fourth Sunday of Advent"
+      "title": "Commentary: Feast of the Holy Family"
     },
     {
       "details": "There will be ONE mass on Sunday, 27th December, 2026. Offertory will be led by St. Vincent de Paul and the Monday borns. Prayer of the faithful will be led by the Lectors.",
@@ -26,18 +26,12 @@
   "schedules": {
     "liturgicalWeek": "4th Week of Advent, 20th - 26th Dec, 2026",
     "events": [
-      {
-        "details": "Date: 20th December, 2026 | Time: 6pm | Venue: Church Premises",
-        "rate": "",
-        "subtitle": "Further details for the event will be communicated in due course",
-        "title": "Carol Service"
-      }
     ],
     "masses": [
       {
         "details": "",
-        "subtitle": "First Mass at 7:00am, Second Mass at 9:30am",
-        "title": "Fourth Sunday of Advent"
+        "subtitle": "Mass at 7:30am",
+        "title": "The Holy Family of Jesus, Mary and Joseph"
       },
       {
         "details": "",
